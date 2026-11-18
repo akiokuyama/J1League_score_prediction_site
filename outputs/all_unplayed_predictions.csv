@@ -38,7 +38,7 @@ match_id,date,home_team,away_team,predicted_home,predicted_away
 2026_27-j1-18-g-os-vs-y-fm,2026-12-06,g-os,y-fm,1,1
 2026_27-j1-19-shim-vs-kobe,2026-12-12,shim,kobe,1,1
 2026_27-j1-19-c-os-vs-mcd,2026-12-12,c-os,mcd,1,1
-2026_27-j1-19-g-os-vs-tk-v,2026-12-12,g-os,tk-v,1,0
+2026_27-j1-19-g-os-vs-tk-v,2026-12-12,g-os,tk-v,1,1
 2026_27-j1-19-y-fm-vs-ngsk,2026-12-13,y-fm,ngsk,1,0
 2026_27-j1-19-kyot-vs-chib,2026-12-13,kyot,chib,1,1
 2026_27-j1-19-okay-vs-kasw,2026-12-13,okay,kasw,1,1
@@ -60,7 +60,7 @@ match_id,date,home_team,away_team,predicted_home,predicted_away
 2026_27-j1-20-g-os-vs-mcd,2026-12-19,g-os,mcd,1,1
 2026_27-j1-21-kasm-vs-mito,2027-02-13,kasm,mito,1,0
 2026_27-j1-21-kasw-vs-shim,2027-02-13,kasw,shim,1,1
-2026_27-j1-21-mcd-vs-chib,2027-02-13,mcd,chib,1,0
+2026_27-j1-21-mcd-vs-chib,2027-02-13,mcd,chib,1,1
 2026_27-j1-21-nago-vs-FCtk,2027-02-13,nago,FCtk,1,1
 2026_27-j1-21-kyot-vs-y-fm,2027-02-13,kyot,y-fm,1,1
 2026_27-j1-21-c-os-vs-g-os,2027-02-13,c-os,g-os,1,1
@@ -125,7 +125,7 @@ match_id,date,home_team,away_team,predicted_home,predicted_away
 2026_27-j1-27-nago-vs-kobe,2027-03-20,nago,kobe,1,1
 2026_27-j1-27-c-os-vs-kyot,2027-03-20,c-os,kyot,1,1
 2026_27-j1-27-hiro-vs-g-os,2027-03-20,hiro,g-os,1,0
-2026_27-j1-27-fuku-vs-chib,2027-03-20,fuku,chib,1,0
+2026_27-j1-27-fuku-vs-chib,2027-03-20,fuku,chib,1,1
 2026_27-j1-27-ngsk-vs-okay,2027-03-20,ngsk,okay,1,1
 2026_27-j1-27-shim-vs-kasm,2027-03-21,shim,kasm,1,1
 2026_27-j1-28-kasm-vs-y-fm,2027-04-03,kasm,y-fm,1,1
@@ -194,7 +194,7 @@ match_id,date,home_team,away_team,predicted_home,predicted_away
 2026_27-j1-34-chib-vs-shim,2027-05-09,chib,shim,1,1
 2026_27-j1-34-kasw-vs-mcd,2027-05-09,kasw,mcd,1,1
 2026_27-j1-34-FCtk-vs-tk-v,2027-05-09,FCtk,tk-v,1,0
-2026_27-j1-34-y-fm-vs-g-os,2027-05-09,y-fm,g-os,1,0
+2026_27-j1-34-y-fm-vs-g-os,2027-05-09,y-fm,g-os,1,1
 2026_27-j1-34-c-os-vs-nago,2027-05-09,c-os,nago,1,1
 2026_27-j1-34-hiro-vs-ngsk,2027-05-09,hiro,ngsk,1,0
 2026_27-j1-34-fuku-vs-kyot,2027-05-09,fuku,kyot,1,1

@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-11T10:46:09+09:00",
+  "last_updated": "2026-11-18T12:22:24+09:00",
   "season": "2026_27",
   "league": "J1",
   "competition": "明治安田J1リーグ",
@@ -21,12 +21,12 @@
       },
       "expected_goals": {
         "home": 1.6808204695332243,
-        "away": 1.0236469729115085
+        "away": 1.0339077130770722
       },
       "result_probabilities": {
-        "away_win": 0.23032327036739778,
-        "draw": 0.2421123209693053,
-        "home_win": 0.5275644086632969
+        "away_win": 0.23280737756042594,
+        "draw": 0.24209989567202767,
+        "home_win": 0.5250927267675464
       },
       "score_candidates": [
         {
@@ -34,48 +34,48 @@
           "home_goals": 1,
           "away_goals": 1,
           "result": "draw",
-          "poisson_probability": 0.11512388208117044,
-          "probability": 0.11512388208117043,
-          "combined_score": 0.11512388208117043
+          "poisson_probability": 0.11509086693740218,
+          "probability": 0.11509086693740218,
+          "combined_score": 0.11509086693740218
         },
         {
           "score": "1-0",
           "home_goals": 1,
           "away_goals": 0,
           "result": "home_win",
-          "poisson_probability": 0.11246443854928743,
-          "probability": 0.11246443854928743,
-          "combined_score": 0.11246443854928743
+          "poisson_probability": 0.1113163829631115,
+          "probability": 0.1113163829631115,
+          "combined_score": 0.1113163829631115
         },
         {
           "score": "2-1",
           "home_goals": 2,
           "away_goals": 1,
           "result": "home_win",
-          "poisson_probability": 0.09675128876708022,
-          "probability": 0.09675128876708022,
-          "combined_score": 0.09675128876708022
+          "poisson_probability": 0.09672354250235508,
+          "probability": 0.09672354250235508,
+          "combined_score": 0.09672354250235508
         },
         {
           "score": "2-0",
           "home_goals": 2,
           "away_goals": 0,
           "result": "home_win",
-          "poisson_probability": 0.09451626520410188,
-          "probability": 0.09451626520410188,
-          "combined_score": 0.09451626520410188
+          "poisson_probability": 0.09355142753939863,
+          "probability": 0.09355142753939863,
+          "combined_score": 0.09355142753939863
         },
         {
           "score": "0-1",
           "home_goals": 0,
           "away_goals": 1,
           "result": "away_win",
-          "poisson_probability": 0.0684926701976334,
-          "probability": 0.0684926701976334,
-          "combined_score": 0.0684926701976334
+          "poisson_probability": 0.06847302791913507,
+          "probability": 0.0684730279191351,
+          "combined_score": 0.0684730279191351
         }
       ],
-      "predicted_goal_diff": 0.6571734966217158,
+      "predicted_goal_diff": 0.6469127564561521,
       "scorer_candidates": {
         "home": [
           {
@@ -494,13 +494,13 @@
         "away": 1
       },
       "expected_goals": {
-        "home": 1.1449302617974568,
+        "home": 1.1326850438505898,
         "away": 1.2862974606744029
       },
       "result_probabilities": {
-        "away_win": 0.3972324032707727,
-        "draw": 0.2736678926962421,
-        "home_win": 0.3290997040329853
+        "away_win": 0.39992833926180466,
+        "draw": 0.2743269373968143,
+        "home_win": 0.3257447233413811
       },
       "score_candidates": [
         {
@@ -508,48 +508,48 @@
           "home_goals": 1,
           "away_goals": 1,
           "result": "draw",
-          "poisson_probability": 0.12949612289514204,
-          "probability": 0.12949612289514198,
-          "combined_score": 0.12949612289514198
+          "poisson_probability": 0.12968949782166656,
+          "probability": 0.12968949782166658,
+          "combined_score": 0.12968949782166658
         },
         {
           "score": "0-1",
           "home_goals": 0,
           "away_goals": 1,
           "result": "away_win",
-          "poisson_probability": 0.11310393935421234,
-          "probability": 0.1131039393542123,
-          "combined_score": 0.1131039393542123
+          "poisson_probability": 0.11449740466315687,
+          "probability": 0.11449740466315692,
+          "combined_score": 0.11449740466315692
         },
         {
           "score": "1-0",
           "home_goals": 1,
           "away_goals": 0,
           "result": "home_win",
-          "poisson_probability": 0.1006735431377183,
-          "probability": 0.10067354313771826,
-          "combined_score": 0.10067354313771826
+          "poisson_probability": 0.1008238776695327,
+          "probability": 0.10082387766953273,
+          "combined_score": 0.10082387766953273
         },
         {
           "score": "0-0",
           "home_goals": 0,
           "away_goals": 0,
           "result": "draw",
-          "poisson_probability": 0.08792984734255184,
-          "probability": 0.0879298473425518,
-          "combined_score": 0.0879298473425518
+          "poisson_probability": 0.0890131623233759,
+          "probability": 0.08901316232337592,
+          "combined_score": 0.08901316232337592
         },
         {
           "score": "1-2",
           "home_goals": 1,
           "away_goals": 2,
           "result": "away_win",
-          "poisson_probability": 0.08328526702360078,
-          "probability": 0.08328526702360076,
-          "combined_score": 0.08328526702360076
+          "poisson_probability": 0.0834096358620741,
+          "probability": 0.08340963586207413,
+          "combined_score": 0.08340963586207413
         }
       ],
-      "predicted_goal_diff": -0.14136719887694604,
+      "predicted_goal_diff": -0.1536124168238131,
       "scorer_candidates": {
         "home": [
           {
@@ -794,14 +794,14 @@
             "player": "武藤　嘉紀",
             "team": "kobe",
             "position": "FW",
-            "score": 1.1712,
-            "probability": 0.29827765609878554,
+            "score": 1.1784,
+            "probability": 0.29937937792617864,
             "source": "football_lab_player_stats",
             "goals": 4,
             "assists": 3,
-            "cbp_90": 2.38,
+            "cbp_90": 2.41,
             "played_games": 11,
-            "scorer_score": 1.1712
+            "scorer_score": 1.1784
           },
           {
             "rank": 2,
@@ -809,7 +809,7 @@
             "team": "kobe",
             "position": "FW",
             "score": 1.001485714285714,
-            "probability": 0.2550553376652671,
+            "probability": 0.2544332740536421,
             "source": "football_lab_player_stats",
             "goals": 2,
             "assists": 2,
@@ -822,14 +822,14 @@
             "player": "大迫　勇也",
             "team": "kobe",
             "position": "FW",
-            "score": 0.9984000000000001,
-            "probability": 0.2542694773301123,
+            "score": 1.0008000000000001,
+            "probability": 0.2542590643487098,
             "source": "football_lab_player_stats",
             "goals": 6,
             "assists": 0,
-            "cbp_90": 1.66,
+            "cbp_90": 1.67,
             "played_games": 12,
-            "scorer_score": 0.9984000000000001
+            "scorer_score": 1.0008000000000001
           },
           {
             "rank": 4,
@@ -837,7 +837,7 @@
             "team": "kobe",
             "position": "MF",
             "score": 0.43500000000000005,
-            "probability": 0.11078447780308379,
+            "probability": 0.11051428156643563,
             "source": "football_lab_player_stats",
             "goals": 1,
             "assists": 0,
@@ -851,7 +851,7 @@
             "team": "kobe",
             "position": "DF",
             "score": 0.3204571428571429,
-            "probability": 0.08161305110275124,
+            "probability": 0.08141400210503395,
             "source": "football_lab_player_stats",
             "goals": 2,
             "assists": 1,
@@ -968,13 +968,13 @@
         "away": 1
       },
       "expected_goals": {
-        "home": 1.1569375417941596,
-        "away": 1.1800990238188398
+        "home": 1.20714238479305,
+        "away": 1.104342462950088
       },
       "result_probabilities": {
-        "away_win": 0.36518623704966946,
-        "draw": 0.28099116688792203,
-        "home_win": 0.3538225960624086
+        "away_win": 0.3334866666224885,
+        "draw": 0.28237607322951297,
+        "home_win": 0.3841372601479985
       },
       "score_candidates": [
         {
@@ -982,48 +982,48 @@
           "home_goals": 1,
           "away_goals": 1,
           "result": "draw",
-          "poisson_probability": 0.1319075658727775,
-          "probability": 0.13190756587277752,
-          "combined_score": 0.13190756587277752
-        },
-        {
-          "score": "0-1",
-          "home_goals": 0,
-          "away_goals": 1,
-          "result": "away_win",
-          "poisson_probability": 0.11401442265259837,
-          "probability": 0.11401442265259841,
-          "combined_score": 0.11401442265259841
+          "poisson_probability": 0.13212970210514932,
+          "probability": 0.13212970210514932,
+          "combined_score": 0.13212970210514932
         },
         {
           "score": "1-0",
           "home_goals": 1,
           "away_goals": 0,
           "result": "home_win",
-          "poisson_probability": 0.11177669264221593,
-          "probability": 0.11177669264221596,
-          "combined_score": 0.11177669264221596
+          "poisson_probability": 0.11964558688813279,
+          "probability": 0.11964558688813277,
+          "combined_score": 0.11964558688813277
+        },
+        {
+          "score": "0-1",
+          "home_goals": 0,
+          "away_goals": 1,
+          "result": "away_win",
+          "poisson_probability": 0.10945660078682547,
+          "probability": 0.10945660078682545,
+          "combined_score": 0.10945660078682545
         },
         {
           "score": "0-0",
           "home_goals": 0,
           "away_goals": 0,
           "result": "draw",
-          "poisson_probability": 0.09661428435356544,
-          "probability": 0.09661428435356545,
-          "combined_score": 0.09661428435356545
+          "poisson_probability": 0.09911472614611622,
+          "probability": 0.0991147261461162,
+          "combined_score": 0.0991147261461162
         },
         {
-          "score": "1-2",
-          "home_goals": 1,
-          "away_goals": 2,
-          "result": "away_win",
-          "poisson_probability": 0.07783199486039202,
-          "probability": 0.07783199486039205,
-          "combined_score": 0.07783199486039205
+          "score": "2-1",
+          "home_goals": 2,
+          "away_goals": 1,
+          "result": "home_win",
+          "poisson_probability": 0.07974968185060262,
+          "probability": 0.0797496818506026,
+          "combined_score": 0.0797496818506026
         }
       ],
-      "predicted_goal_diff": -0.023161482024680158,
+      "predicted_goal_diff": 0.10279992184296205,
       "scorer_candidates": {
         "home": [
           {
@@ -1205,13 +1205,13 @@
         "away": 0
       },
       "expected_goals": {
-        "home": 1.5978100184909687,
-        "away": 0.9233324270434196
+        "home": 1.5513918536037177,
+        "away": 0.939294722748941
       },
       "result_probabilities": {
-        "away_win": 0.2177070915917075,
-        "draw": 0.2505474796481451,
-        "home_win": 0.5317454287601474
+        "away_win": 0.2285731444097959,
+        "draw": 0.25539068550024063,
+        "home_win": 0.5160361700899634
       },
       "score_candidates": [
         {
@@ -1219,48 +1219,48 @@
           "home_goals": 1,
           "away_goals": 0,
           "result": "home_win",
-          "poisson_probability": 0.12841822011074555,
-          "probability": 0.12841822011074555,
-          "combined_score": 0.12841822011074555
+          "poisson_probability": 0.1285422654406709,
+          "probability": 0.1285422654406709,
+          "combined_score": 0.1285422654406709
         },
         {
           "score": "1-1",
           "home_goals": 1,
           "away_goals": 1,
           "result": "draw",
-          "poisson_probability": 0.11857270685145077,
-          "probability": 0.11857270685145077,
-          "combined_score": 0.11857270685145077
+          "poisson_probability": 0.12073907157861574,
+          "probability": 0.12073907157861574,
+          "combined_score": 0.12073907157861574
         },
         {
           "score": "2-0",
           "home_goals": 2,
           "away_goals": 0,
           "result": "home_win",
-          "poisson_probability": 0.10259395932486381,
-          "probability": 0.10259395932486383,
-          "combined_score": 0.10259395932486383
+          "poisson_probability": 0.09970971172421177,
+          "probability": 0.09970971172421177,
+          "combined_score": 0.09970971172421177
         },
         {
           "score": "2-1",
           "home_goals": 2,
           "away_goals": 1,
           "result": "home_win",
-          "poisson_probability": 0.09472832946342037,
-          "probability": 0.09472832946342037,
-          "combined_score": 0.09472832946342037
+          "poisson_probability": 0.09365680602937032,
+          "probability": 0.09365680602937032,
+          "combined_score": 0.09365680602937032
         },
         {
           "score": "0-0",
           "home_goals": 0,
           "away_goals": 0,
           "result": "draw",
-          "poisson_probability": 0.0803713949872642,
-          "probability": 0.0803713949872642,
-          "combined_score": 0.0803713949872642
+          "poisson_probability": 0.08285609154262409,
+          "probability": 0.08285609154262409,
+          "combined_score": 0.08285609154262409
         }
       ],
-      "predicted_goal_diff": 0.6744775914475492,
+      "predicted_goal_diff": 0.6120971308547767,
       "scorer_candidates": {
         "home": [
           {
@@ -1916,13 +1916,13 @@
         "away": 1
       },
       "expected_goals": {
-        "home": 1.2421231294255677,
-        "away": 1.4200231341432012
+        "home": 1.2534946874085209,
+        "away": 1.4104673469621123
       },
       "result_probabilities": {
-        "away_win": 0.41163794306607715,
-        "draw": 0.2591053213789742,
-        "home_win": 0.3292567355549487
+        "away_win": 0.40671002736859013,
+        "draw": 0.2592698456129439,
+        "home_win": 0.33402012701846595
       },
       "score_candidates": [
         {
@@ -1930,48 +1930,48 @@
           "home_goals": 1,
           "away_goals": 1,
           "result": "draw",
-          "poisson_probability": 0.12311622935682354,
-          "probability": 0.12311622935682354,
-          "combined_score": 0.12311622935682354
+          "poisson_probability": 0.12318334607289856,
+          "probability": 0.12318334607289855,
+          "combined_score": 0.12318334607289855
         },
         {
           "score": "0-1",
           "home_goals": 0,
           "away_goals": 1,
           "result": "away_win",
-          "poisson_probability": 0.09911757251775827,
-          "probability": 0.09911757251775828,
-          "combined_score": 0.09911757251775828
-        },
-        {
-          "score": "1-2",
-          "home_goals": 1,
-          "away_goals": 2,
-          "result": "away_win",
-          "poisson_probability": 0.08741394693758489,
-          "probability": 0.0874139469375849,
-          "combined_score": 0.0874139469375849
+          "poisson_probability": 0.09827193310852256,
+          "probability": 0.09827193310852254,
+          "combined_score": 0.09827193310852254
         },
         {
           "score": "1-0",
           "home_goals": 1,
           "away_goals": 0,
           "result": "home_win",
-          "poisson_probability": 0.08670015748096112,
-          "probability": 0.08670015748096115,
-          "combined_score": 0.08670015748096115
+          "poisson_probability": 0.08733512784837798,
+          "probability": 0.08733512784837798,
+          "combined_score": 0.08733512784837798
+        },
+        {
+          "score": "1-2",
+          "home_goals": 1,
+          "away_goals": 2,
+          "result": "away_win",
+          "poisson_probability": 0.08687304366267849,
+          "probability": 0.08687304366267848,
+          "combined_score": 0.08687304366267848
         },
         {
           "score": "2-1",
           "home_goals": 2,
           "away_goals": 1,
           "result": "home_win",
-          "poisson_probability": 0.0764627580458868,
-          "probability": 0.07646275804588681,
-          "combined_score": 0.07646275804588681
+          "poisson_probability": 0.07720483493979181,
+          "probability": 0.07720483493979181,
+          "combined_score": 0.07720483493979181
         }
       ],
-      "predicted_goal_diff": -0.17790000471763356,
+      "predicted_goal_diff": -0.1569726595535914,
       "scorer_candidates": {
         "home": [
           {
@@ -2153,13 +2153,13 @@
         "away": 1
       },
       "expected_goals": {
-        "home": 1.31673943053468,
-        "away": 1.0366442669990616
+        "home": 1.3557008723096389,
+        "away": 1.034722484864248
       },
       "result_probabilities": {
-        "away_win": 0.2935430679160585,
-        "draw": 0.27638134006810455,
-        "home_win": 0.4300755920158369
+        "away_win": 0.2859706246452252,
+        "draw": 0.2728081902464818,
+        "home_win": 0.441221185108293
       },
       "score_candidates": [
         {
@@ -2167,48 +2167,48 @@
           "home_goals": 1,
           "away_goals": 1,
           "result": "draw",
-          "poisson_probability": 0.12973975635467408,
-          "probability": 0.12973975635467402,
-          "combined_score": 0.12973975635467402
+          "poisson_probability": 0.12848316959046482,
+          "probability": 0.12848316959046485,
+          "combined_score": 0.12848316959046485
         },
         {
           "score": "1-0",
           "home_goals": 1,
           "away_goals": 0,
           "result": "home_win",
-          "poisson_probability": 0.1251535946176139,
-          "probability": 0.12515359461761388,
-          "combined_score": 0.12515359461761388
+          "poisson_probability": 0.12417162231409457,
+          "probability": 0.12417162231409458,
+          "combined_score": 0.12417162231409458
         },
         {
           "score": "0-1",
           "home_goals": 0,
           "away_goals": 1,
           "result": "away_win",
-          "poisson_probability": 0.09853107862198027,
-          "probability": 0.09853107862198023,
-          "combined_score": 0.09853107862198023
+          "poisson_probability": 0.09477250639484694,
+          "probability": 0.09477250639484694,
+          "combined_score": 0.09477250639484694
         },
         {
           "score": "0-0",
           "home_goals": 0,
           "away_goals": 0,
           "result": "draw",
-          "poisson_probability": 0.09504811029073049,
-          "probability": 0.09504811029073044,
-          "combined_score": 0.09504811029073044
+          "poisson_probability": 0.09159219769664208,
+          "probability": 0.09159219769664209,
+          "combined_score": 0.09159219769664209
         },
         {
           "score": "2-1",
           "home_goals": 2,
           "away_goals": 1,
           "result": "home_win",
-          "poisson_probability": 0.08541672645008085,
-          "probability": 0.08541672645008082,
-          "combined_score": 0.08541672645008082
+          "poisson_probability": 0.08709237254545023,
+          "probability": 0.08709237254545023,
+          "combined_score": 0.08709237254545023
         }
       ],
-      "predicted_goal_diff": 0.28009516353561836,
+      "predicted_goal_diff": 0.32097838744539087,
       "scorer_candidates": {
         "home": [
           {
@@ -2289,7 +2289,7 @@
             "team": "okay",
             "position": "MF",
             "score": 0.5328571428571429,
-            "probability": 0.2526299775764194,
+            "probability": 0.25215179236295715,
             "source": "football_lab_player_stats",
             "goals": 2,
             "assists": 0,
@@ -2303,7 +2303,7 @@
             "team": "okay",
             "position": "MF",
             "score": 0.4533846153846154,
-            "probability": 0.2149516934388103,
+            "probability": 0.21454482675419437,
             "source": "football_lab_player_stats",
             "goals": 1,
             "assists": 1,
@@ -2317,7 +2317,7 @@
             "team": "okay",
             "position": "FW",
             "score": 0.4379076923076923,
-            "probability": 0.2076140143210823,
+            "probability": 0.2072210366043905,
             "source": "football_lab_player_stats",
             "goals": 1,
             "assists": 0,
@@ -2331,7 +2331,7 @@
             "team": "okay",
             "position": "DF",
             "score": 0.3906285714285715,
-            "probability": 0.18519876962063303,
+            "probability": 0.18484822011723057,
             "source": "football_lab_player_stats",
             "goals": 0,
             "assists": 3,
@@ -2344,14 +2344,14 @@
             "player": "宮本　英治",
             "team": "okay",
             "position": "MF",
-            "score": 0.29446153846153844,
-            "probability": 0.13960554504305492,
+            "score": 0.29846153846153844,
+            "probability": 0.14123412416122735,
             "source": "football_lab_player_stats",
             "goals": 0,
             "assists": 1,
-            "cbp_90": 1.28,
+            "cbp_90": 1.3,
             "played_games": 13,
-            "scorer_score": 0.29446153846153844
+            "scorer_score": 0.29846153846153844
           }
         ]
       },
@@ -2690,14 +2690,14 @@
             "player": "武藤　嘉紀",
             "team": "kobe",
             "position": "FW",
-            "score": 1.1712,
-            "probability": 0.29827765609878554,
+            "score": 1.1784,
+            "probability": 0.29937937792617864,
             "source": "football_lab_player_stats",
             "goals": 4,
             "assists": 3,
-            "cbp_90": 2.38,
+            "cbp_90": 2.41,
             "played_games": 11,
-            "scorer_score": 1.1712
+            "scorer_score": 1.1784
           },
           {
             "rank": 2,
@@ -2705,7 +2705,7 @@
             "team": "kobe",
             "position": "FW",
             "score": 1.001485714285714,
-            "probability": 0.2550553376652671,
+            "probability": 0.2544332740536421,
             "source": "football_lab_player_stats",
             "goals": 2,
             "assists": 2,
@@ -2718,14 +2718,14 @@
             "player": "大迫　勇也",
             "team": "kobe",
             "position": "FW",
-            "score": 0.9984000000000001,
-            "probability": 0.2542694773301123,
+            "score": 1.0008000000000001,
+            "probability": 0.2542590643487098,
             "source": "football_lab_player_stats",
             "goals": 6,
             "assists": 0,
-            "cbp_90": 1.66,
+            "cbp_90": 1.67,
             "played_games": 12,
-            "scorer_score": 0.9984000000000001
+            "scorer_score": 1.0008000000000001
           },
           {
             "rank": 4,
@@ -2733,7 +2733,7 @@
             "team": "kobe",
             "position": "MF",
             "score": 0.43500000000000005,
-            "probability": 0.11078447780308379,
+            "probability": 0.11051428156643563,
             "source": "football_lab_player_stats",
             "goals": 1,
             "assists": 0,
@@ -2747,7 +2747,7 @@
             "team": "kobe",
             "position": "DF",
             "score": 0.3204571428571429,
-            "probability": 0.08161305110275124,
+            "probability": 0.08141400210503395,
             "source": "football_lab_player_stats",
             "goals": 2,
             "assists": 1,
