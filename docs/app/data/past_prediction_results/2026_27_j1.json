@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-23T17:27:05+09:00",
+  "generated_at": "2026-11-25T13:49:50+09:00",
   "season": "2026_27",
   "league": "J1",
   "source": {
@@ -7,8 +7,8 @@
     "actual_matches": "Data/processed/matches_2026_27_j1_clean.csv"
   },
   "diagnostics": {
-    "prediction_history_files": 140,
-    "prediction_history_matches": 8865,
+    "prediction_history_files": 142,
+    "prediction_history_matches": 9110,
     "prediction_history_unique_matches": 429,
     "matches_rows": 380,
     "match_id_matched": 380,
