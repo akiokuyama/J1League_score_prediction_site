@@ -1,14 +1,4 @@
 match_id,date,home_team,away_team,predicted_home,predicted_away
-2026_27-j1-18-FCtk-vs-ka-f,2026-12-04,FCtk,ka-f,1,1
-2026_27-j1-18-kasw-vs-fuku,2026-12-06,kasw,fuku,1,1
-2026_27-j1-18-chib-vs-kasm,2026-12-05,chib,kasm,1,1
-2026_27-j1-18-uraw-vs-nago,2026-12-05,uraw,nago,1,1
-2026_27-j1-18-tk-v-vs-kyot,2026-12-05,tk-v,kyot,1,1
-2026_27-j1-18-c-os-vs-mito,2026-12-05,c-os,mito,1,1
-2026_27-j1-18-ngsk-vs-shim,2026-12-05,ngsk,shim,1,1
-2026_27-j1-18-mcd-vs-okay,2026-12-06,mcd,okay,1,0
-2026_27-j1-18-hiro-vs-kobe,2026-12-06,hiro,kobe,1,1
-2026_27-j1-18-g-os-vs-y-fm,2026-12-06,g-os,y-fm,1,1
 2026_27-j1-19-shim-vs-kobe,2026-12-12,shim,kobe,1,1
 2026_27-j1-19-c-os-vs-mcd,2026-12-12,c-os,mcd,1,1
 2026_27-j1-19-g-os-vs-tk-v,2026-12-12,g-os,tk-v,1,1
@@ -146,7 +136,7 @@ match_id,date,home_team,away_team,predicted_home,predicted_away
 2026_27-j1-32-chib-vs-hiro,2027-04-29,chib,hiro,1,1
 2026_27-j1-32-kasw-vs-FCtk,2027-04-29,kasw,FCtk,1,1
 2026_27-j1-32-ka-f-vs-mito,2027-04-29,ka-f,mito,2,1
-2026_27-j1-32-y-fm-vs-nago,2027-04-29,y-fm,nago,1,1
+2026_27-j1-32-y-fm-vs-nago,2027-04-29,y-fm,nago,1,0
 2026_27-j1-32-shim-vs-okay,2027-04-29,shim,okay,1,1
 2026_27-j1-32-kyot-vs-g-os,2027-04-29,kyot,g-os,1,1
 2026_27-j1-32-c-os-vs-ngsk,2027-04-29,c-os,ngsk,1,1
@@ -203,7 +193,7 @@ match_id,date,home_team,away_team,predicted_home,predicted_away
 2026_27-j1-37-ngsk-vs-mcd,2027-05-29,ngsk,mcd,1,1
 2026_27-j1-38-kasm-vs-FCtk,2027-06-06,kasm,FCtk,1,1
 2026_27-j1-38-mito-vs-y-fm,2027-06-06,mito,y-fm,1,1
-2026_27-j1-38-uraw-vs-g-os,2027-06-06,uraw,g-os,1,0
+2026_27-j1-38-uraw-vs-g-os,2027-06-06,uraw,g-os,1,1
 2026_27-j1-38-chib-vs-kasw,2027-06-06,chib,kasw,1,1
 2026_27-j1-38-mcd-vs-c-os,2027-06-06,mcd,c-os,1,1
 2026_27-j1-38-ka-f-vs-hiro,2027-06-06,ka-f,hiro,1,1
@@ -211,6 +201,5 @@ match_id,date,home_team,away_team,predicted_home,predicted_away
 2026_27-j1-38-nago-vs-tk-v,2027-06-06,nago,tk-v,1,0
 2026_27-j1-38-kobe-vs-kyot,2027-06-06,kobe,kyot,1,1
 2026_27-j1-38-okay-vs-fuku,2027-06-06,okay,fuku,1,0
-2026_27-j1-18-kasw-vs-fuku,2026-12-06,kasw,fuku,1,1
 2026_27-j1-16-kyot-vs-kobe,2027-04-14,kyot,kobe,1,1
 2026_27-j1-20-kyot-vs-okay,2026-12-19,kyot,okay,1,1

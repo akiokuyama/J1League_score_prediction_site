@@ -1,0 +1,967 @@
+{
+  "last_updated": "2026-12-09T15:31:00+09:00",
+  "season": "2026_27",
+  "league": "J1",
+  "competition": "明治安田J1リーグ",
+  "category": "j1",
+  "matchweek": 16,
+  "model_version": "reviewed_point_in_time_normal_v1",
+  "feature_policy": {
+    "exclude_weather": true
+  },
+  "matches": [
+    {
+      "match_id": "2026_27-j1-16-kyot-vs-kobe",
+      "date": "2027-04-14",
+      "home_team": "kyot",
+      "away_team": "kobe",
+      "predicted_score": {
+        "home": 1,
+        "away": 1
+      },
+      "expected_goals": {
+        "home": 1.1957351092475306,
+        "away": 1.2923147046150367
+      },
+      "result_probabilities": {
+        "away_win": 0.387841089519752,
+        "draw": 0.27042414877610893,
+        "home_win": 0.34173476170413913
+      },
+      "score_candidates": [
+        {
+          "score": "1-1",
+          "home_goals": 1,
+          "away_goals": 1,
+          "result": "draw",
+          "poisson_probability": 0.12836978130118382,
+          "probability": 0.12836978130118376,
+          "combined_score": 0.12836978130118376
+        },
+        {
+          "score": "0-1",
+          "home_goals": 0,
+          "away_goals": 1,
+          "result": "away_win",
+          "poisson_probability": 0.10735637041047176,
+          "probability": 0.10735637041047172,
+          "combined_score": 0.10735637041047172
+        },
+        {
+          "score": "1-0",
+          "home_goals": 1,
+          "away_goals": 0,
+          "result": "home_win",
+          "poisson_probability": 0.09933322033925433,
+          "probability": 0.0993332203392543,
+          "combined_score": 0.0993332203392543
+        },
+        {
+          "score": "0-0",
+          "home_goals": 0,
+          "away_goals": 0,
+          "result": "draw",
+          "poisson_probability": 0.08307293109572082,
+          "probability": 0.0830729310957208,
+          "combined_score": 0.0830729310957208
+        },
+        {
+          "score": "1-2",
+          "home_goals": 1,
+          "away_goals": 2,
+          "result": "away_win",
+          "poisson_probability": 0.08294707800186811,
+          "probability": 0.08294707800186807,
+          "combined_score": 0.08294707800186807
+        }
+      ],
+      "predicted_goal_diff": -0.09657959536750615,
+      "scorer_candidates": {
+        "home": [
+          {
+            "rank": 1,
+            "player": "ラファエル　エリアス",
+            "team": "kyot",
+            "position": "FW",
+            "score": 1.2,
+            "probability": 0.37436825036921795,
+            "source": "football_lab_player_stats",
+            "goals": 10,
+            "assists": 4,
+            "cbp_90": 1.0,
+            "played_games": 15,
+            "scorer_score": 1.2
+          },
+          {
+            "rank": 2,
+            "player": "アレックス　ソウザ",
+            "team": "kyot",
+            "position": "FW",
+            "score": 0.6440727272727272,
+            "probability": 0.20093365001635113,
+            "source": "football_lab_player_stats",
+            "goals": 3,
+            "assists": 0,
+            "cbp_90": 1.32,
+            "played_games": 11,
+            "scorer_score": 0.6440727272727272
+          },
+          {
+            "rank": 3,
+            "player": "新井　晴樹",
+            "team": "kyot",
+            "position": "MF",
+            "score": 0.6223529411764706,
+            "probability": 0.19415765141697675,
+            "source": "football_lab_player_stats",
+            "goals": 5,
+            "assists": 3,
+            "cbp_90": 1.2,
+            "played_games": 17,
+            "scorer_score": 0.6223529411764706
+          },
+          {
+            "rank": 4,
+            "player": "中野　瑠馬",
+            "team": "kyot",
+            "position": "MF",
+            "score": 0.40430769230769237,
+            "probability": 0.12613330281670576,
+            "source": "football_lab_player_stats",
+            "goals": 2,
+            "assists": 1,
+            "cbp_90": 1.06,
+            "played_games": 13,
+            "scorer_score": 0.40430769230769237
+          },
+          {
+            "rank": 5,
+            "player": "ジョアン　ペドロ",
+            "team": "kyot",
+            "position": "MF",
+            "score": 0.33466666666666667,
+            "probability": 0.10440714538074856,
+            "source": "football_lab_player_stats",
+            "goals": 1,
+            "assists": 0,
+            "cbp_90": 1.34,
+            "played_games": 15,
+            "scorer_score": 0.33466666666666667
+          }
+        ],
+        "away": [
+          {
+            "rank": 1,
+            "player": "武藤　嘉紀",
+            "team": "kobe",
+            "position": "FW",
+            "score": 1.1643999999999999,
+            "probability": 0.29831641616240484,
+            "source": "football_lab_player_stats",
+            "goals": 4,
+            "assists": 3,
+            "cbp_90": 2.56,
+            "played_games": 12,
+            "scorer_score": 1.1643999999999999
+          },
+          {
+            "rank": 2,
+            "player": "大迫　勇也",
+            "team": "kobe",
+            "position": "FW",
+            "score": 1.0599999999999998,
+            "probability": 0.2715693929338278,
+            "source": "football_lab_player_stats",
+            "goals": 8,
+            "assists": 0,
+            "cbp_90": 1.75,
+            "played_games": 15,
+            "scorer_score": 1.0599999999999998
+          },
+          {
+            "rank": 3,
+            "player": "エリキ",
+            "team": "kobe",
+            "position": "FW",
+            "score": 0.8400000000000001,
+            "probability": 0.2152059340230334,
+            "source": "football_lab_player_stats",
+            "goals": 2,
+            "assists": 2,
+            "cbp_90": 2.0,
+            "played_games": 10,
+            "scorer_score": 0.8400000000000001
+          },
+          {
+            "rank": 4,
+            "player": "髙橋　壱晟",
+            "team": "kobe",
+            "position": "MF",
+            "score": 0.4806666666666667,
+            "probability": 0.1231456178020691,
+            "source": "football_lab_player_stats",
+            "goals": 1,
+            "assists": 1,
+            "cbp_90": 1.57,
+            "played_games": 9,
+            "scorer_score": 0.4806666666666667
+          },
+          {
+            "rank": 5,
+            "player": "酒井　高徳",
+            "team": "kobe",
+            "position": "DF",
+            "score": 0.3581714285714286,
+            "probability": 0.09176263907866485,
+            "source": "football_lab_player_stats",
+            "goals": 0,
+            "assists": 1,
+            "cbp_90": 2.06,
+            "played_games": 14,
+            "scorer_score": 0.3581714285714286
+          }
+        ]
+      },
+      "feature_source": {
+        "type": "feature_row",
+        "dataset_path": null,
+        "row_index": null,
+        "warnings": [],
+        "diagnostics": {
+          "missing_columns": [],
+          "missing_dummy_columns": [],
+          "missing_non_dummy_columns": [],
+          "extra_columns": [],
+          "non_numeric_columns": []
+        }
+      },
+      "model_info": {
+        "feature_count": 156,
+        "max_goals": 8,
+        "top_n_scores": 5,
+        "prediction_strategy": "legacy_three_model_combination",
+        "probability_calibration": {
+          "method": "temperature_scaling",
+          "temperature": 1.0
+        }
+      },
+      "section": 16
+    },
+    {
+      "match_id": "2026_27-j1-16-kasm-vs-mcd",
+      "date": "2026-12-16",
+      "home_team": "kasm",
+      "away_team": "mcd",
+      "predicted_score": {
+        "home": 1,
+        "away": 1
+      },
+      "expected_goals": {
+        "home": 1.5901952879487211,
+        "away": 1.2622241380120531
+      },
+      "result_probabilities": {
+        "away_win": 0.3033740143155395,
+        "draw": 0.24638641185826013,
+        "home_win": 0.45023957382620045
+      },
+      "score_candidates": [
+        {
+          "score": "1-1",
+          "home_goals": 1,
+          "away_goals": 1,
+          "result": "draw",
+          "poisson_probability": 0.1158294202003709,
+          "probability": 0.11582942020037092,
+          "combined_score": 0.11582942020037092
+        },
+        {
+          "score": "2-1",
+          "home_goals": 2,
+          "away_goals": 1,
+          "result": "home_win",
+          "poisson_probability": 0.09209569910423113,
+          "probability": 0.09209569910423114,
+          "combined_score": 0.09209569910423114
+        },
+        {
+          "score": "1-0",
+          "home_goals": 1,
+          "away_goals": 0,
+          "result": "home_win",
+          "poisson_probability": 0.09176612672199178,
+          "probability": 0.09176612672199179,
+          "combined_score": 0.09176612672199179
+        },
+        {
+          "score": "1-2",
+          "home_goals": 1,
+          "away_goals": 2,
+          "result": "away_win",
+          "poisson_probability": 0.07310134503442453,
+          "probability": 0.07310134503442453,
+          "combined_score": 0.07310134503442453
+        },
+        {
+          "score": "2-0",
+          "home_goals": 2,
+          "away_goals": 0,
+          "result": "home_win",
+          "poisson_probability": 0.07296303115330828,
+          "probability": 0.0729630311533083,
+          "combined_score": 0.0729630311533083
+        }
+      ],
+      "predicted_goal_diff": 0.327971149936668,
+      "scorer_candidates": {
+        "home": [
+          {
+            "rank": 1,
+            "player": "レオ　セアラ",
+            "team": "kasm",
+            "position": "FW",
+            "score": 1.3784,
+            "probability": 0.3061602321470335,
+            "source": "football_lab_player_stats",
+            "goals": 13,
+            "assists": 0,
+            "cbp_90": 1.41,
+            "played_games": 15,
+            "scorer_score": 1.3784
+          },
+          {
+            "rank": 2,
+            "player": "チャヴリッチ",
+            "team": "kasm",
+            "position": "FW",
+            "score": 1.1030117647058824,
+            "probability": 0.24499299038251737,
+            "source": "football_lab_player_stats",
+            "goals": 7,
+            "assists": 1,
+            "cbp_90": 2.39,
+            "played_games": 17,
+            "scorer_score": 1.1030117647058824
+          },
+          {
+            "rank": 3,
+            "player": "松村　優太",
+            "team": "kasm",
+            "position": "MF",
+            "score": 0.7558823529411764,
+            "probability": 0.16789111771061843,
+            "source": "football_lab_player_stats",
+            "goals": 2,
+            "assists": 3,
+            "cbp_90": 2.75,
+            "played_games": 17,
+            "scorer_score": 0.7558823529411764
+          },
+          {
+            "rank": 4,
+            "player": "鈴木　優磨",
+            "team": "kasm",
+            "position": "FW",
+            "score": 0.6441,
+            "probability": 0.14306283047439367,
+            "source": "football_lab_player_stats",
+            "goals": 1,
+            "assists": 5,
+            "cbp_90": 1.59,
+            "played_games": 16,
+            "scorer_score": 0.6441
+          },
+          {
+            "rank": 5,
+            "player": "柴崎　岳",
+            "team": "kasm",
+            "position": "MF",
+            "score": 0.6208235294117648,
+            "probability": 0.13789282928543714,
+            "source": "football_lab_player_stats",
+            "goals": 0,
+            "assists": 2,
+            "cbp_90": 2.81,
+            "played_games": 17,
+            "scorer_score": 0.6208235294117648
+          }
+        ],
+        "away": [
+          {
+            "rank": 1,
+            "player": "相馬　勇紀",
+            "team": "mcd",
+            "position": "FW",
+            "score": 1.052329411764706,
+            "probability": 0.28216102216841266,
+            "source": "football_lab_player_stats",
+            "goals": 3,
+            "assists": 6,
+            "cbp_90": 2.62,
+            "played_games": 17,
+            "scorer_score": 1.052329411764706
+          },
+          {
+            "rank": 2,
+            "player": "テテ　イェンギ",
+            "team": "mcd",
+            "position": "FW",
+            "score": 0.7642285714285714,
+            "probability": 0.20491256109907738,
+            "source": "football_lab_player_stats",
+            "goals": 5,
+            "assists": 1,
+            "cbp_90": 1.22,
+            "played_games": 14,
+            "scorer_score": 0.7642285714285714
+          },
+          {
+            "rank": 3,
+            "player": "西村　拓真",
+            "team": "mcd",
+            "position": "FW",
+            "score": 0.723529411764706,
+            "probability": 0.19399989785526092,
+            "source": "football_lab_player_stats",
+            "goals": 6,
+            "assists": 0,
+            "cbp_90": 1.25,
+            "played_games": 17,
+            "scorer_score": 0.723529411764706
+          },
+          {
+            "rank": 4,
+            "player": "明本　考浩",
+            "team": "mcd",
+            "position": "MF",
+            "score": 0.6337142857142857,
+            "probability": 0.16991777348502826,
+            "source": "football_lab_player_stats",
+            "goals": 3,
+            "assists": 2,
+            "cbp_90": 1.74,
+            "played_games": 14,
+            "scorer_score": 0.6337142857142857
+          },
+          {
+            "rank": 5,
+            "player": "望月　ヘンリー海輝",
+            "team": "mcd",
+            "position": "DF",
+            "score": 0.5557333333333334,
+            "probability": 0.1490087453922208,
+            "source": "football_lab_player_stats",
+            "goals": 2,
+            "assists": 4,
+            "cbp_90": 2.14,
+            "played_games": 15,
+            "scorer_score": 0.5557333333333334
+          }
+        ]
+      },
+      "feature_source": {
+        "type": "feature_row",
+        "dataset_path": null,
+        "row_index": null,
+        "warnings": [],
+        "diagnostics": {
+          "missing_columns": [],
+          "missing_dummy_columns": [],
+          "missing_non_dummy_columns": [],
+          "extra_columns": [],
+          "non_numeric_columns": []
+        }
+      },
+      "model_info": {
+        "feature_count": 156,
+        "max_goals": 8,
+        "top_n_scores": 5,
+        "prediction_strategy": "legacy_three_model_combination",
+        "probability_calibration": {
+          "method": "temperature_scaling",
+          "temperature": 1.0
+        }
+      },
+      "section": 16
+    },
+    {
+      "match_id": "2026_27-j1-16-g-os-vs-kasw",
+      "date": "2026-12-16",
+      "home_team": "g-os",
+      "away_team": "kasw",
+      "predicted_score": {
+        "home": 1,
+        "away": 1
+      },
+      "expected_goals": {
+        "home": 1.1296887478444122,
+        "away": 1.21773227747761
+      },
+      "result_probabilities": {
+        "away_win": 0.3815845779540995,
+        "draw": 0.27993144910713963,
+        "home_win": 0.3384839729387609
+      },
+      "score_candidates": [
+        {
+          "score": "1-1",
+          "home_goals": 1,
+          "away_goals": 1,
+          "result": "draw",
+          "poisson_probability": 0.1315352933321745,
+          "probability": 0.13153529333217448,
+          "combined_score": 0.13153529333217448
+        },
+        {
+          "score": "0-1",
+          "home_goals": 0,
+          "away_goals": 1,
+          "result": "away_win",
+          "poisson_probability": 0.11643498581636788,
+          "probability": 0.11643498581636785,
+          "combined_score": 0.11643498581636785
+        },
+        {
+          "score": "1-0",
+          "home_goals": 1,
+          "away_goals": 0,
+          "result": "home_win",
+          "poisson_probability": 0.10801659425882551,
+          "probability": 0.1080165942588255,
+          "combined_score": 0.1080165942588255
+        },
+        {
+          "score": "0-0",
+          "home_goals": 0,
+          "away_goals": 0,
+          "result": "draw",
+          "poisson_probability": 0.09561624338113903,
+          "probability": 0.095616243381139,
+          "combined_score": 0.095616243381139
+        },
+        {
+          "score": "1-2",
+          "home_goals": 1,
+          "away_goals": 2,
+          "result": "away_win",
+          "poisson_probability": 0.08008738615903718,
+          "probability": 0.08008738615903717,
+          "combined_score": 0.08008738615903717
+        }
+      ],
+      "predicted_goal_diff": -0.08804352963319784,
+      "scorer_candidates": {
+        "home": [
+          {
+            "rank": 1,
+            "player": "イッサム　ジェバリ",
+            "team": "g-os",
+            "position": "FW",
+            "score": 1.008,
+            "probability": 0.28669905648912597,
+            "source": "football_lab_player_stats",
+            "goals": 5,
+            "assists": 3,
+            "cbp_90": 1.7,
+            "played_games": 13,
+            "scorer_score": 1.008
+          },
+          {
+            "rank": 2,
+            "player": "宇佐美　貴史",
+            "team": "g-os",
+            "position": "FW",
+            "score": 0.7605818181818181,
+            "probability": 0.2163274698963405,
+            "source": "football_lab_player_stats",
+            "goals": 2,
+            "assists": 0,
+            "cbp_90": 2.26,
+            "played_games": 11,
+            "scorer_score": 0.7605818181818181
+          },
+          {
+            "rank": 3,
+            "player": "食野　亮太郎",
+            "team": "g-os",
+            "position": "FW",
+            "score": 0.6514285714285715,
+            "probability": 0.1852817031732447,
+            "source": "football_lab_player_stats",
+            "goals": 2,
+            "assists": 0,
+            "cbp_90": 2.0,
+            "played_games": 14,
+            "scorer_score": 0.6514285714285715
+          },
+          {
+            "rank": 4,
+            "player": "山下　諒也",
+            "team": "g-os",
+            "position": "FW",
+            "score": 0.6493714285714286,
+            "probability": 0.18469660305796076,
+            "source": "football_lab_player_stats",
+            "goals": 0,
+            "assists": 3,
+            "cbp_90": 2.17,
+            "played_games": 14,
+            "scorer_score": 0.6493714285714286
+          },
+          {
+            "rank": 5,
+            "player": "安部　柊斗",
+            "team": "g-os",
+            "position": "MF",
+            "score": 0.4465,
+            "probability": 0.1269951673833281,
+            "source": "football_lab_player_stats",
+            "goals": 0,
+            "assists": 2,
+            "cbp_90": 1.92,
+            "played_games": 16,
+            "scorer_score": 0.4465
+          }
+        ],
+        "away": [
+          {
+            "rank": 1,
+            "player": "瀬川　祐輔",
+            "team": "kasw",
+            "position": "MF",
+            "score": 0.9125000000000001,
+            "probability": 0.2273129689894556,
+            "source": "football_lab_player_stats",
+            "goals": 8,
+            "assists": 2,
+            "cbp_90": 1.75,
+            "played_games": 16,
+            "scorer_score": 0.9125000000000001
+          },
+          {
+            "rank": 2,
+            "player": "久保　藤次郎",
+            "team": "kasw",
+            "position": "MF",
+            "score": 0.8963529411764706,
+            "probability": 0.2232905735027445,
+            "source": "football_lab_player_stats",
+            "goals": 5,
+            "assists": 3,
+            "cbp_90": 2.57,
+            "played_games": 17,
+            "scorer_score": 0.8963529411764706
+          },
+          {
+            "rank": 3,
+            "player": "小泉　佳穂",
+            "team": "kasw",
+            "position": "MF",
+            "score": 0.8663529411764705,
+            "probability": 0.2158172704126802,
+            "source": "football_lab_player_stats",
+            "goals": 4,
+            "assists": 5,
+            "cbp_90": 2.42,
+            "played_games": 17,
+            "scorer_score": 0.8663529411764705
+          },
+          {
+            "rank": 4,
+            "player": "遠藤　渓太",
+            "team": "kasw",
+            "position": "MF",
+            "score": 0.6897500000000001,
+            "probability": 0.17182369354572824,
+            "source": "football_lab_player_stats",
+            "goals": 5,
+            "assists": 1,
+            "cbp_90": 1.73,
+            "played_games": 16,
+            "scorer_score": 0.6897500000000001
+          },
+          {
+            "rank": 5,
+            "player": "山内　日向汰",
+            "team": "kasw",
+            "position": "MF",
+            "score": 0.6493333333333333,
+            "probability": 0.1617554935493916,
+            "source": "football_lab_player_stats",
+            "goals": 5,
+            "assists": 0,
+            "cbp_90": 1.58,
+            "played_games": 15,
+            "scorer_score": 0.6493333333333333
+          }
+        ]
+      },
+      "feature_source": {
+        "type": "feature_row",
+        "dataset_path": null,
+        "row_index": null,
+        "warnings": [],
+        "diagnostics": {
+          "missing_columns": [],
+          "missing_dummy_columns": [],
+          "missing_non_dummy_columns": [],
+          "extra_columns": [],
+          "non_numeric_columns": []
+        }
+      },
+      "model_info": {
+        "feature_count": 156,
+        "max_goals": 8,
+        "top_n_scores": 5,
+        "prediction_strategy": "legacy_three_model_combination",
+        "probability_calibration": {
+          "method": "temperature_scaling",
+          "temperature": 1.0
+        }
+      },
+      "section": 16
+    },
+    {
+      "match_id": "2026_27-j1-16-kyot-vs-kobe",
+      "date": "2027-04-14",
+      "home_team": "kyot",
+      "away_team": "kobe",
+      "predicted_score": {
+        "home": 1,
+        "away": 1
+      },
+      "expected_goals": {
+        "home": 1.1957351092475306,
+        "away": 1.2923147046150367
+      },
+      "result_probabilities": {
+        "away_win": 0.387841089519752,
+        "draw": 0.27042414877610893,
+        "home_win": 0.34173476170413913
+      },
+      "score_candidates": [
+        {
+          "score": "1-1",
+          "home_goals": 1,
+          "away_goals": 1,
+          "result": "draw",
+          "poisson_probability": 0.12836978130118382,
+          "probability": 0.12836978130118376,
+          "combined_score": 0.12836978130118376
+        },
+        {
+          "score": "0-1",
+          "home_goals": 0,
+          "away_goals": 1,
+          "result": "away_win",
+          "poisson_probability": 0.10735637041047176,
+          "probability": 0.10735637041047172,
+          "combined_score": 0.10735637041047172
+        },
+        {
+          "score": "1-0",
+          "home_goals": 1,
+          "away_goals": 0,
+          "result": "home_win",
+          "poisson_probability": 0.09933322033925433,
+          "probability": 0.0993332203392543,
+          "combined_score": 0.0993332203392543
+        },
+        {
+          "score": "0-0",
+          "home_goals": 0,
+          "away_goals": 0,
+          "result": "draw",
+          "poisson_probability": 0.08307293109572082,
+          "probability": 0.0830729310957208,
+          "combined_score": 0.0830729310957208
+        },
+        {
+          "score": "1-2",
+          "home_goals": 1,
+          "away_goals": 2,
+          "result": "away_win",
+          "poisson_probability": 0.08294707800186811,
+          "probability": 0.08294707800186807,
+          "combined_score": 0.08294707800186807
+        }
+      ],
+      "predicted_goal_diff": -0.09657959536750615,
+      "scorer_candidates": {
+        "home": [
+          {
+            "rank": 1,
+            "player": "ラファエル　エリアス",
+            "team": "kyot",
+            "position": "FW",
+            "score": 1.2,
+            "probability": 0.37436825036921795,
+            "source": "football_lab_player_stats",
+            "goals": 10,
+            "assists": 4,
+            "cbp_90": 1.0,
+            "played_games": 15,
+            "scorer_score": 1.2
+          },
+          {
+            "rank": 2,
+            "player": "アレックス　ソウザ",
+            "team": "kyot",
+            "position": "FW",
+            "score": 0.6440727272727272,
+            "probability": 0.20093365001635113,
+            "source": "football_lab_player_stats",
+            "goals": 3,
+            "assists": 0,
+            "cbp_90": 1.32,
+            "played_games": 11,
+            "scorer_score": 0.6440727272727272
+          },
+          {
+            "rank": 3,
+            "player": "新井　晴樹",
+            "team": "kyot",
+            "position": "MF",
+            "score": 0.6223529411764706,
+            "probability": 0.19415765141697675,
+            "source": "football_lab_player_stats",
+            "goals": 5,
+            "assists": 3,
+            "cbp_90": 1.2,
+            "played_games": 17,
+            "scorer_score": 0.6223529411764706
+          },
+          {
+            "rank": 4,
+            "player": "中野　瑠馬",
+            "team": "kyot",
+            "position": "MF",
+            "score": 0.40430769230769237,
+            "probability": 0.12613330281670576,
+            "source": "football_lab_player_stats",
+            "goals": 2,
+            "assists": 1,
+            "cbp_90": 1.06,
+            "played_games": 13,
+            "scorer_score": 0.40430769230769237
+          },
+          {
+            "rank": 5,
+            "player": "ジョアン　ペドロ",
+            "team": "kyot",
+            "position": "MF",
+            "score": 0.33466666666666667,
+            "probability": 0.10440714538074856,
+            "source": "football_lab_player_stats",
+            "goals": 1,
+            "assists": 0,
+            "cbp_90": 1.34,
+            "played_games": 15,
+            "scorer_score": 0.33466666666666667
+          }
+        ],
+        "away": [
+          {
+            "rank": 1,
+            "player": "武藤　嘉紀",
+            "team": "kobe",
+            "position": "FW",
+            "score": 1.1643999999999999,
+            "probability": 0.29831641616240484,
+            "source": "football_lab_player_stats",
+            "goals": 4,
+            "assists": 3,
+            "cbp_90": 2.56,
+            "played_games": 12,
+            "scorer_score": 1.1643999999999999
+          },
+          {
+            "rank": 2,
+            "player": "大迫　勇也",
+            "team": "kobe",
+            "position": "FW",
+            "score": 1.0599999999999998,
+            "probability": 0.2715693929338278,
+            "source": "football_lab_player_stats",
+            "goals": 8,
+            "assists": 0,
+            "cbp_90": 1.75,
+            "played_games": 15,
+            "scorer_score": 1.0599999999999998
+          },
+          {
+            "rank": 3,
+            "player": "エリキ",
+            "team": "kobe",
+            "position": "FW",
+            "score": 0.8400000000000001,
+            "probability": 0.2152059340230334,
+            "source": "football_lab_player_stats",
+            "goals": 2,
+            "assists": 2,
+            "cbp_90": 2.0,
+            "played_games": 10,
+            "scorer_score": 0.8400000000000001
+          },
+          {
+            "rank": 4,
+            "player": "髙橋　壱晟",
+            "team": "kobe",
+            "position": "MF",
+            "score": 0.4806666666666667,
+            "probability": 0.1231456178020691,
+            "source": "football_lab_player_stats",
+            "goals": 1,
+            "assists": 1,
+            "cbp_90": 1.57,
+            "played_games": 9,
+            "scorer_score": 0.4806666666666667
+          },
+          {
+            "rank": 5,
+            "player": "酒井　高徳",
+            "team": "kobe",
+            "position": "DF",
+            "score": 0.3581714285714286,
+            "probability": 0.09176263907866485,
+            "source": "football_lab_player_stats",
+            "goals": 0,
+            "assists": 1,
+            "cbp_90": 2.06,
+            "played_games": 14,
+            "scorer_score": 0.3581714285714286
+          }
+        ]
+      },
+      "feature_source": {
+        "type": "feature_row",
+        "dataset_path": null,
+        "row_index": null,
+        "warnings": [],
+        "diagnostics": {
+          "missing_columns": [],
+          "missing_dummy_columns": [],
+          "missing_non_dummy_columns": [],
+          "extra_columns": [],
+          "non_numeric_columns": []
+        }
+      },
+      "model_info": {
+        "feature_count": 156,
+        "max_goals": 8,
+        "top_n_scores": 5,
+        "prediction_strategy": "legacy_three_model_combination",
+        "probability_calibration": {
+          "method": "temperature_scaling",
+          "temperature": 1.0
+        }
+      },
+      "section": 16
+    }
+  ],
+  "skipped_matches": [],
+  "warnings": [],
+  "data_sources": {
+    "features": "/home/runner/work/J1League_score_prediction_site/J1League_score_prediction_site/Data/features/upcoming_features_2026_27_j1.csv"
+  }
+}
