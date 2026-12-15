@@ -164,3 +164,29 @@ def test_merge_replaces_rescheduled_fixture_with_official_result() -> None:
     assert len(merged) == 1
     assert merged.iloc[0]["match_date"] == "2026-10-18"
     assert merged.iloc[0]["status"] == "finished"
+
+
+def test_merge_handles_missing_rounds_and_existing_duplicates() -> None:
+    columns = ["section", "match_date", "home_team", "away_team", "status"]
+    existing = pd.DataFrame(
+        [
+            (10, "2026-10-18", "mcd", "fuku", "finished"),
+            (10, "2026-10-17", "mcd", "fuku", "unplayed"),
+            (28, "2027-03-20", "okay", "kasw", "unplayed"),
+        ],
+        columns=columns,
+    )
+    fresh = pd.DataFrame(
+        [
+            (None, "2027-03-20", "okay", "kasw", "finished"),
+            (None, "2027-05-01", "okay", "kasw", "unplayed"),
+        ],
+        columns=columns,
+    )
+
+    merged = _merge_with_existing(fresh, existing)
+    assert list(merged["match_date"]) == ["2026-10-18", "2027-03-20", "2027-05-01"]
+    assert list(merged["status"]) == ["finished", "finished", "unplayed"]
+    assert list(merged["section"].iloc[:2]) == [10, 28]
+    assert pd.isna(merged["section"].iloc[2])
+    pd.testing.assert_frame_equal(_merge_with_existing(fresh, merged), merged)

@@ -347,25 +347,35 @@ def _merge_with_existing(fresh: pd.DataFrame, existing: pd.DataFrame) -> pd.Data
         return fresh
     if fresh.empty:
         return existing.copy()
-    # The J.League can reschedule a fixture while keeping its round and clubs.
-    # Matching on the date would retain the old fixture as an additional,
-    # permanently-unplayed row, so a refreshed result must instead replace it
-    # by its stable competition identity.
-    keys = ["section", "home_team", "away_team"]
-    old = existing.copy()
-    for col in fresh.columns:
-        if col in old.columns and fresh[col].dtype == object and old[col].dtype != object:
-            old[col] = old[col].astype(object)
-    old = old.set_index(keys)
-    new = fresh.copy().set_index(keys)
-    for index, row in new.iterrows():
-        if index not in old.index:
-            old.loc[index, row.index] = row
-            continue
-        for col, value in row.items():
-            if pd.notna(value) and str(value) != "":
-                old.loc[index, col] = value
-    return old.reset_index()
+    old_rows = existing.to_dict("records")
+    new_rows = fresh.to_dict("records")
+    rounds_by_date: dict[tuple, set] = {}
+    for row in old_rows + new_rows:
+        if pd.notna(row["match_date"]) and pd.notna(row["section"]):
+            dated_fixture = (row["match_date"], row["home_team"], row["away_team"])
+            rounds_by_date.setdefault(dated_fixture, set()).add(row["section"])
+
+    def fixture_key(row: dict[str, Any]) -> tuple:
+        teams = (row["home_team"], row["away_team"])
+        if pd.notna(row["section"]):
+            # A rescheduled match keeps its round and clubs.
+            return ("round", row["section"], *teams)
+        date = _text(row["match_date"])
+        rounds = rounds_by_date.get((date, *teams), set())
+        if len(rounds) == 1:
+            return ("round", next(iter(rounds)), *teams)
+        return ("date", date, *teams)
+
+    merged: dict[tuple, dict[str, Any]] = {}
+    for row in old_rows:
+        key = fixture_key(row)
+        # Older snapshots can contain both the original fixture and its result.
+        if merged.get(key, {}).get("status") != "finished":
+            merged[key] = row
+    for row in new_rows:
+        target = merged.setdefault(fixture_key(row), row.copy())
+        target.update({col: value for col, value in row.items() if pd.notna(value) and value != ""})
+    return pd.DataFrame(merged.values(), columns=existing.columns.union(fresh.columns, sort=False))
 
 
 def _filter_profile_matches(df: pd.DataFrame, profile: CompetitionProfile) -> pd.DataFrame:
