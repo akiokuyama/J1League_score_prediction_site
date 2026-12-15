@@ -416,7 +416,7 @@ def scrape_matches(
         "competition_key": profile.key,
     }
     try:
-        fetched = fetch_html(data_site_url, use_cache=use_cache)
+        fetched = fetch_html(data_site_url, use_cache=use_cache, encoding="utf-8")
         info["cache_path"] = str(fetched.cache_path)
         info["from_cache"] = fetched.from_cache
         df = _parse_data_site_tables(fetched.html, data_site_url, profile)

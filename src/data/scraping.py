@@ -39,6 +39,7 @@ def fetch_html(
     retries: int = 3,
     delay_seconds: float = 1.0,
     timeout: int = 20,
+    encoding: str | None = None,
 ) -> FetchResult:
     cache_path = cache_path_for_url(url, cache_dir)
     cache_path.parent.mkdir(parents=True, exist_ok=True)
@@ -55,7 +56,7 @@ def fetch_html(
                 timeout=timeout,
             )
             response.raise_for_status()
-            response.encoding = response.apparent_encoding or response.encoding
+            response.encoding = encoding or response.apparent_encoding or response.encoding
             cache_path.write_text(response.text, encoding="utf-8")
             if delay_seconds > 0:
                 time.sleep(delay_seconds * (attempt + 1))
