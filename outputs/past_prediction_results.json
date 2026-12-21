@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T18:45:29+09:00",
+  "generated_at": "2026-12-21T15:40:13+09:00",
   "season": "2026_27",
   "league": "J1",
   "source": {
@@ -12,12 +12,12 @@
     "prediction_history_unique_matches": 429,
     "matches_rows": 380,
     "match_id_matched": 380,
-    "finished_matched": 187,
-    "score_complete_matched": 187,
-    "evaluation_target_matches": 187,
+    "finished_matched": 199,
+    "score_complete_matched": 199,
+    "evaluation_target_matches": 199,
     "unmatched_prediction_matches": 49,
-    "matched_but_unplayed": 193,
-    "matched_but_missing_score": 193
+    "matched_but_unplayed": 181,
+    "matched_but_missing_score": 181
   },
   "matches": [
     {
@@ -13668,6 +13668,882 @@
           "poisson_probability": 0.07914719934841859,
           "probability": 0.07914719934841856,
           "combined_score": 0.07914719934841856
+        }
+      ]
+    },
+    {
+      "match_id": "2026_27-j1-16-g-os-vs-kasw",
+      "matchweek": 16,
+      "date": "2026-12-16",
+      "kickoff": "19:03",
+      "venue": "パナスタ",
+      "home_team": "g-os",
+      "away_team": "kasw",
+      "predicted_score": {
+        "home": 1,
+        "away": 1
+      },
+      "actual_score": {
+        "home": 1,
+        "away": 0
+      },
+      "predicted_result": "draw",
+      "actual_result": "home_win",
+      "is_result_correct": false,
+      "is_score_correct": false,
+      "result_probabilities": {
+        "away_win": 0.38983861717386376,
+        "draw": 0.27429710501968463,
+        "home_win": 0.3358642778064516
+      },
+      "score_candidates": [
+        {
+          "score": "1-1",
+          "home_goals": 1,
+          "away_goals": 1,
+          "result": "draw",
+          "poisson_probability": 0.12976621582823192,
+          "probability": 0.12976621582823192,
+          "combined_score": 0.12976621582823192
+        },
+        {
+          "score": "0-1",
+          "home_goals": 0,
+          "away_goals": 1,
+          "result": "away_win",
+          "poisson_probability": 0.11212372267917735,
+          "probability": 0.11212372267917736,
+          "combined_score": 0.11212372267917736
+        },
+        {
+          "score": "1-0",
+          "home_goals": 1,
+          "away_goals": 0,
+          "result": "home_win",
+          "poisson_probability": 0.10224180566436343,
+          "probability": 0.10224180566436346,
+          "combined_score": 0.10224180566436346
+        },
+        {
+          "score": "0-0",
+          "home_goals": 0,
+          "away_goals": 0,
+          "result": "draw",
+          "poisson_probability": 0.08834142069538087,
+          "probability": 0.08834142069538087,
+          "combined_score": 0.08834142069538087
+        },
+        {
+          "score": "1-2",
+          "home_goals": 1,
+          "away_goals": 2,
+          "result": "away_win",
+          "poisson_probability": 0.08235022191244726,
+          "probability": 0.08235022191244727,
+          "combined_score": 0.08235022191244727
+        }
+      ]
+    },
+    {
+      "match_id": "2026_27-j1-16-kasm-vs-mcd",
+      "matchweek": 16,
+      "date": "2026-12-16",
+      "kickoff": "19:03",
+      "venue": "メルスタ",
+      "home_team": "kasm",
+      "away_team": "mcd",
+      "predicted_score": {
+        "home": 1,
+        "away": 1
+      },
+      "actual_score": {
+        "home": 1,
+        "away": 0
+      },
+      "predicted_result": "draw",
+      "actual_result": "home_win",
+      "is_result_correct": false,
+      "is_score_correct": false,
+      "result_probabilities": {
+        "away_win": 0.2955991848409659,
+        "draw": 0.2506964125735089,
+        "home_win": 0.4537044025855253
+      },
+      "score_candidates": [
+        {
+          "score": "1-1",
+          "home_goals": 1,
+          "away_goals": 1,
+          "result": "draw",
+          "poisson_probability": 0.11872267471014783,
+          "probability": 0.11872267471014786,
+          "combined_score": 0.11872267471014786
+        },
+        {
+          "score": "1-0",
+          "home_goals": 1,
+          "away_goals": 0,
+          "result": "home_win",
+          "poisson_probability": 0.09857521752343079,
+          "probability": 0.0985752175234308,
+          "combined_score": 0.0985752175234308
+        },
+        {
+          "score": "2-1",
+          "home_goals": 2,
+          "away_goals": 1,
+          "result": "home_win",
+          "poisson_probability": 0.09215119540464892,
+          "probability": 0.09215119540464893,
+          "combined_score": 0.09215119540464893
+        },
+        {
+          "score": "2-0",
+          "home_goals": 2,
+          "away_goals": 0,
+          "result": "home_win",
+          "poisson_probability": 0.07651296733530383,
+          "probability": 0.07651296733530384,
+          "combined_score": 0.07651296733530384
+        },
+        {
+          "score": "0-1",
+          "home_goals": 0,
+          "away_goals": 1,
+          "result": "away_win",
+          "poisson_probability": 0.07647797420553318,
+          "probability": 0.0764779742055332,
+          "combined_score": 0.0764779742055332
+        }
+      ]
+    },
+    {
+      "match_id": "2026_27-j1-20-chib-vs-c-os",
+      "matchweek": 20,
+      "date": "2026-12-19",
+      "kickoff": "13:03",
+      "venue": "フクアリ",
+      "home_team": "chib",
+      "away_team": "c-os",
+      "predicted_score": {
+        "home": 1,
+        "away": 1
+      },
+      "actual_score": {
+        "home": 1,
+        "away": 0
+      },
+      "predicted_result": "draw",
+      "actual_result": "home_win",
+      "is_result_correct": false,
+      "is_score_correct": false,
+      "result_probabilities": {
+        "away_win": 0.36857346167514043,
+        "draw": 0.2736930642219576,
+        "home_win": 0.3577334741029019
+      },
+      "score_candidates": [
+        {
+          "score": "1-1",
+          "home_goals": 1,
+          "away_goals": 1,
+          "result": "draw",
+          "poisson_probability": 0.12964115228832257,
+          "probability": 0.1296411522883226,
+          "combined_score": 0.1296411522883226
+        },
+        {
+          "score": "0-1",
+          "home_goals": 0,
+          "away_goals": 1,
+          "result": "away_win",
+          "poisson_probability": 0.10710303561122014,
+          "probability": 0.1071030356112202,
+          "combined_score": 0.1071030356112202
+        },
+        {
+          "score": "1-0",
+          "home_goals": 1,
+          "away_goals": 0,
+          "result": "home_win",
+          "poisson_probability": 0.10514672766362888,
+          "probability": 0.10514672766362892,
+          "combined_score": 0.10514672766362892
+        },
+        {
+          "score": "0-0",
+          "home_goals": 0,
+          "away_goals": 0,
+          "result": "draw",
+          "poisson_probability": 0.08686696715187477,
+          "probability": 0.0868669671518748,
+          "combined_score": 0.0868669671518748
+        },
+        {
+          "score": "1-2",
+          "home_goals": 1,
+          "away_goals": 2,
+          "result": "away_win",
+          "poisson_probability": 0.07992083415287142,
+          "probability": 0.07992083415287145,
+          "combined_score": 0.07992083415287145
+        }
+      ]
+    },
+    {
+      "match_id": "2026_27-j1-20-fuku-vs-shim",
+      "matchweek": 20,
+      "date": "2026-12-19",
+      "kickoff": "14:33",
+      "venue": "ベススタ",
+      "home_team": "fuku",
+      "away_team": "shim",
+      "predicted_score": {
+        "home": 1,
+        "away": 0
+      },
+      "actual_score": {
+        "home": 1,
+        "away": 1
+      },
+      "predicted_result": "home_win",
+      "actual_result": "draw",
+      "is_result_correct": false,
+      "is_score_correct": false,
+      "result_probabilities": {
+        "away_win": 0.302326208554907,
+        "draw": 0.29688374279984614,
+        "home_win": 0.4007900486452469
+      },
+      "score_candidates": [
+        {
+          "score": "1-0",
+          "home_goals": 1,
+          "away_goals": 0,
+          "result": "home_win",
+          "poisson_probability": 0.1396208669404589,
+          "probability": 0.13962086694045886,
+          "combined_score": 0.13962086694045886
+        },
+        {
+          "score": "1-1",
+          "home_goals": 1,
+          "away_goals": 1,
+          "result": "draw",
+          "poisson_probability": 0.13382125930986102,
+          "probability": 0.13382125930986097,
+          "combined_score": 0.13382125930986097
+        },
+        {
+          "score": "0-0",
+          "home_goals": 0,
+          "away_goals": 0,
+          "result": "draw",
+          "poisson_probability": 0.12130533725362623,
+          "probability": 0.12130533725362619,
+          "combined_score": 0.12130533725362619
+        },
+        {
+          "score": "0-1",
+          "home_goals": 0,
+          "away_goals": 1,
+          "result": "away_win",
+          "poisson_probability": 0.11626652482547828,
+          "probability": 0.11626652482547829,
+          "combined_score": 0.11626652482547829
+        },
+        {
+          "score": "2-0",
+          "home_goals": 2,
+          "away_goals": 0,
+          "result": "home_win",
+          "poisson_probability": 0.08035090180923836,
+          "probability": 0.08035090180923835,
+          "combined_score": 0.08035090180923835
+        }
+      ]
+    },
+    {
+      "match_id": "2026_27-j1-20-g-os-vs-mcd",
+      "matchweek": 20,
+      "date": "2026-12-19",
+      "kickoff": "16:03",
+      "venue": "パナスタ",
+      "home_team": "g-os",
+      "away_team": "mcd",
+      "predicted_score": {
+        "home": 1,
+        "away": 1
+      },
+      "actual_score": {
+        "home": 1,
+        "away": 0
+      },
+      "predicted_result": "draw",
+      "actual_result": "home_win",
+      "is_result_correct": false,
+      "is_score_correct": false,
+      "result_probabilities": {
+        "away_win": 0.39956124356057865,
+        "draw": 0.2728572868418139,
+        "home_win": 0.3275814695976074
+      },
+      "score_candidates": [
+        {
+          "score": "1-1",
+          "home_goals": 1,
+          "away_goals": 1,
+          "result": "draw",
+          "poisson_probability": 0.12919857177849173,
+          "probability": 0.1291985717784917,
+          "combined_score": 0.1291985717784917
+        },
+        {
+          "score": "0-1",
+          "home_goals": 0,
+          "away_goals": 1,
+          "result": "away_win",
+          "poisson_probability": 0.1127228862031211,
+          "probability": 0.11272288620312107,
+          "combined_score": 0.11272288620312107
+        },
+        {
+          "score": "1-0",
+          "home_goals": 1,
+          "away_goals": 0,
+          "result": "home_win",
+          "poisson_probability": 0.09970483733528267,
+          "probability": 0.09970483733528265,
+          "combined_score": 0.09970483733528265
+        },
+        {
+          "score": "0-0",
+          "home_goals": 0,
+          "away_goals": 0,
+          "result": "draw",
+          "poisson_probability": 0.08699025754026778,
+          "probability": 0.08699025754026776,
+          "combined_score": 0.08699025754026776
+        },
+        {
+          "score": "1-2",
+          "home_goals": 1,
+          "away_goals": 2,
+          "result": "away_win",
+          "poisson_probability": 0.08370843078290224,
+          "probability": 0.08370843078290222,
+          "combined_score": 0.08370843078290222
+        }
+      ]
+    },
+    {
+      "match_id": "2026_27-j1-20-ka-f-vs-kasw",
+      "matchweek": 20,
+      "date": "2026-12-19",
+      "kickoff": "16:03",
+      "venue": "Ｕ等々力",
+      "home_team": "ka-f",
+      "away_team": "kasw",
+      "predicted_score": {
+        "home": 1,
+        "away": 1
+      },
+      "actual_score": {
+        "home": 4,
+        "away": 0
+      },
+      "predicted_result": "draw",
+      "actual_result": "home_win",
+      "is_result_correct": false,
+      "is_score_correct": false,
+      "result_probabilities": {
+        "away_win": 0.23485214142168526,
+        "draw": 0.23509611672162184,
+        "home_win": 0.5300517418566928
+      },
+      "score_candidates": [
+        {
+          "score": "1-1",
+          "home_goals": 1,
+          "away_goals": 1,
+          "result": "draw",
+          "poisson_probability": 0.111103745242967,
+          "probability": 0.11110374524296696,
+          "combined_score": 0.11110374524296696
+        },
+        {
+          "score": "1-0",
+          "home_goals": 1,
+          "away_goals": 0,
+          "result": "home_win",
+          "poisson_probability": 0.10195421166631631,
+          "probability": 0.10195421166631627,
+          "combined_score": 0.10195421166631627
+        },
+        {
+          "score": "2-1",
+          "home_goals": 2,
+          "away_goals": 1,
+          "result": "home_win",
+          "poisson_probability": 0.09762936807636112,
+          "probability": 0.09762936807636108,
+          "combined_score": 0.09762936807636108
+        },
+        {
+          "score": "2-0",
+          "home_goals": 2,
+          "away_goals": 0,
+          "result": "home_win",
+          "poisson_probability": 0.08958946645712747,
+          "probability": 0.08958946645712744,
+          "combined_score": 0.08958946645712744
+        },
+        {
+          "score": "0-1",
+          "home_goals": 0,
+          "away_goals": 1,
+          "result": "away_win",
+          "poisson_probability": 0.06321889842285561,
+          "probability": 0.0632188984228556,
+          "combined_score": 0.0632188984228556
+        }
+      ]
+    },
+    {
+      "match_id": "2026_27-j1-20-kasm-vs-tk-v",
+      "matchweek": 20,
+      "date": "2026-12-19",
+      "kickoff": "15:03",
+      "venue": "MUFG国立",
+      "home_team": "kasm",
+      "away_team": "tk-v",
+      "predicted_score": {
+        "home": 1,
+        "away": 0
+      },
+      "actual_score": {
+        "home": 2,
+        "away": 1
+      },
+      "predicted_result": "home_win",
+      "actual_result": "home_win",
+      "is_result_correct": true,
+      "is_score_correct": false,
+      "result_probabilities": {
+        "away_win": 0.20968358520498748,
+        "draw": 0.25441055393964973,
+        "home_win": 0.5359058608553628
+      },
+      "score_candidates": [
+        {
+          "score": "1-0",
+          "home_goals": 1,
+          "away_goals": 0,
+          "result": "home_win",
+          "poisson_probability": 0.13696166168403578,
+          "probability": 0.1369616616840359,
+          "combined_score": 0.1369616616840359
+        },
+        {
+          "score": "1-1",
+          "home_goals": 1,
+          "away_goals": 1,
+          "result": "draw",
+          "poisson_probability": 0.11939711141826372,
+          "probability": 0.11939711141826383,
+          "combined_score": 0.11939711141826383
+        },
+        {
+          "score": "2-0",
+          "home_goals": 2,
+          "away_goals": 0,
+          "result": "home_win",
+          "poisson_probability": 0.10702487078750622,
+          "probability": 0.1070248707875063,
+          "combined_score": 0.1070248707875063
+        },
+        {
+          "score": "2-1",
+          "home_goals": 2,
+          "away_goals": 1,
+          "result": "home_win",
+          "poisson_probability": 0.09329954284156157,
+          "probability": 0.09329954284156165,
+          "combined_score": 0.09329954284156165
+        },
+        {
+          "score": "0-0",
+          "home_goals": 0,
+          "away_goals": 0,
+          "result": "draw",
+          "poisson_probability": 0.08763615705968267,
+          "probability": 0.08763615705968274,
+          "combined_score": 0.08763615705968274
+        }
+      ]
+    },
+    {
+      "match_id": "2026_27-j1-20-kobe-vs-y-fm",
+      "matchweek": 20,
+      "date": "2026-12-19",
+      "kickoff": "15:03",
+      "venue": "ノエスタ",
+      "home_team": "kobe",
+      "away_team": "y-fm",
+      "predicted_score": {
+        "home": 1,
+        "away": 1
+      },
+      "actual_score": {
+        "home": 2,
+        "away": 1
+      },
+      "predicted_result": "draw",
+      "actual_result": "home_win",
+      "is_result_correct": false,
+      "is_score_correct": false,
+      "result_probabilities": {
+        "away_win": 0.35199362173453136,
+        "draw": 0.2396341544843077,
+        "home_win": 0.40837222378116095
+      },
+      "score_candidates": [
+        {
+          "score": "1-1",
+          "home_goals": 1,
+          "away_goals": 1,
+          "result": "draw",
+          "poisson_probability": 0.10946485995340172,
+          "probability": 0.10946485995340172,
+          "combined_score": 0.10946485995340172
+        },
+        {
+          "score": "2-1",
+          "home_goals": 2,
+          "away_goals": 1,
+          "result": "home_win",
+          "poisson_probability": 0.08736083153981566,
+          "probability": 0.08736083153981566,
+          "combined_score": 0.08736083153981566
+        },
+        {
+          "score": "1-2",
+          "home_goals": 1,
+          "away_goals": 2,
+          "result": "away_win",
+          "poisson_probability": 0.0802728449272882,
+          "probability": 0.08027284492728821,
+          "combined_score": 0.08027284492728821
+        },
+        {
+          "score": "1-0",
+          "home_goals": 1,
+          "away_goals": 0,
+          "result": "home_win",
+          "poisson_probability": 0.0746364201709292,
+          "probability": 0.0746364201709292,
+          "combined_score": 0.0746364201709292
+        },
+        {
+          "score": "0-1",
+          "home_goals": 0,
+          "away_goals": 1,
+          "result": "away_win",
+          "poisson_probability": 0.06858082365640412,
+          "probability": 0.06858082365640412,
+          "combined_score": 0.06858082365640412
+        }
+      ]
+    },
+    {
+      "match_id": "2026_27-j1-20-kyot-vs-okay",
+      "matchweek": 20,
+      "date": "2026-12-19",
+      "kickoff": "13:03",
+      "venue": "サンガＳ",
+      "home_team": "kyot",
+      "away_team": "okay",
+      "predicted_score": {
+        "home": 1,
+        "away": 1
+      },
+      "actual_score": {
+        "home": 5,
+        "away": 1
+      },
+      "predicted_result": "draw",
+      "actual_result": "home_win",
+      "is_result_correct": false,
+      "is_score_correct": false,
+      "result_probabilities": {
+        "away_win": 0.3351284521482558,
+        "draw": 0.28998697804302576,
+        "home_win": 0.3748845698087184
+      },
+      "score_candidates": [
+        {
+          "score": "1-1",
+          "home_goals": 1,
+          "away_goals": 1,
+          "result": "draw",
+          "poisson_probability": 0.13373687744236984,
+          "probability": 0.13373687744236987,
+          "combined_score": 0.13373687744236987
+        },
+        {
+          "score": "1-0",
+          "home_goals": 1,
+          "away_goals": 0,
+          "result": "home_win",
+          "poisson_probability": 0.12534554057503894,
+          "probability": 0.12534554057503897,
+          "combined_score": 0.12534554057503897
+        },
+        {
+          "score": "0-1",
+          "home_goals": 0,
+          "away_goals": 1,
+          "result": "away_win",
+          "poisson_probability": 0.11668423888159173,
+          "probability": 0.11668423888159173,
+          "combined_score": 0.11668423888159173
+        },
+        {
+          "score": "0-0",
+          "home_goals": 0,
+          "away_goals": 0,
+          "result": "draw",
+          "poisson_probability": 0.10936287192365986,
+          "probability": 0.10936287192365987,
+          "combined_score": 0.10936287192365987
+        },
+        {
+          "score": "2-1",
+          "home_goals": 2,
+          "away_goals": 1,
+          "result": "home_win",
+          "poisson_probability": 0.07664082381419682,
+          "probability": 0.07664082381419683,
+          "combined_score": 0.07664082381419683
+        }
+      ]
+    },
+    {
+      "match_id": "2026_27-j1-20-mito-vs-FCtk",
+      "matchweek": 20,
+      "date": "2026-12-19",
+      "kickoff": "14:05",
+      "venue": "水戸信ス",
+      "home_team": "mito",
+      "away_team": "FCtk",
+      "predicted_score": {
+        "home": 1,
+        "away": 1
+      },
+      "actual_score": {
+        "home": 0,
+        "away": 0
+      },
+      "predicted_result": "draw",
+      "actual_result": "draw",
+      "is_result_correct": true,
+      "is_score_correct": false,
+      "result_probabilities": {
+        "away_win": 0.41745127318493747,
+        "draw": 0.27250610409987036,
+        "home_win": 0.3100426227151921
+      },
+      "score_candidates": [
+        {
+          "score": "1-1",
+          "home_goals": 1,
+          "away_goals": 1,
+          "result": "draw",
+          "poisson_probability": 0.12887723398067613,
+          "probability": 0.12887723398067605,
+          "combined_score": 0.12887723398067605
+        },
+        {
+          "score": "0-1",
+          "home_goals": 0,
+          "away_goals": 1,
+          "result": "away_win",
+          "poisson_probability": 0.11681540646668172,
+          "probability": 0.11681540646668168,
+          "combined_score": 0.11681540646668168
+        },
+        {
+          "score": "1-0",
+          "home_goals": 1,
+          "away_goals": 0,
+          "result": "home_win",
+          "poisson_probability": 0.09716718011224422,
+          "probability": 0.09716718011224416,
+          "combined_score": 0.09716718011224416
+        },
+        {
+          "score": "0-0",
+          "home_goals": 0,
+          "away_goals": 0,
+          "result": "draw",
+          "poisson_probability": 0.08807314751754368,
+          "probability": 0.08807314751754364,
+          "combined_score": 0.08807314751754364
+        },
+        {
+          "score": "1-2",
+          "home_goals": 1,
+          "away_goals": 2,
+          "result": "away_win",
+          "poisson_probability": 0.08546785766203872,
+          "probability": 0.0854678576620387,
+          "combined_score": 0.0854678576620387
+        }
+      ]
+    },
+    {
+      "match_id": "2026_27-j1-20-nago-vs-hiro",
+      "matchweek": 20,
+      "date": "2026-12-19",
+      "kickoff": "14:03",
+      "venue": "パロ瑞穂",
+      "home_team": "nago",
+      "away_team": "hiro",
+      "predicted_score": {
+        "home": 1,
+        "away": 1
+      },
+      "actual_score": {
+        "home": 0,
+        "away": 4
+      },
+      "predicted_result": "draw",
+      "actual_result": "away_win",
+      "is_result_correct": false,
+      "is_score_correct": false,
+      "result_probabilities": {
+        "away_win": 0.41839288792752394,
+        "draw": 0.2571712783615599,
+        "home_win": 0.32443583371091617
+      },
+      "score_candidates": [
+        {
+          "score": "1-1",
+          "home_goals": 1,
+          "away_goals": 1,
+          "result": "draw",
+          "poisson_probability": 0.12209178595472085,
+          "probability": 0.12209178595472085,
+          "combined_score": 0.12209178595472085
+        },
+        {
+          "score": "0-1",
+          "home_goals": 0,
+          "away_goals": 1,
+          "result": "away_win",
+          "poisson_probability": 0.0982147532919109,
+          "probability": 0.0982147532919109,
+          "combined_score": 0.0982147532919109
+        },
+        {
+          "score": "1-2",
+          "home_goals": 1,
+          "away_goals": 2,
+          "result": "away_win",
+          "poisson_probability": 0.08833504641813653,
+          "probability": 0.08833504641813653,
+          "combined_score": 0.08833504641813653
+        },
+        {
+          "score": "1-0",
+          "home_goals": 1,
+          "away_goals": 0,
+          "result": "home_win",
+          "poisson_probability": 0.08437423651227549,
+          "probability": 0.08437423651227548,
+          "combined_score": 0.08437423651227548
+        },
+        {
+          "score": "2-1",
+          "home_goals": 2,
+          "away_goals": 1,
+          "result": "home_win",
+          "poisson_probability": 0.07588678736130919,
+          "probability": 0.07588678736130917,
+          "combined_score": 0.07588678736130917
+        }
+      ]
+    },
+    {
+      "match_id": "2026_27-j1-20-ngsk-vs-uraw",
+      "matchweek": 20,
+      "date": "2026-12-19",
+      "kickoff": "14:33",
+      "venue": "ピースタ",
+      "home_team": "ngsk",
+      "away_team": "uraw",
+      "predicted_score": {
+        "home": 1,
+        "away": 1
+      },
+      "actual_score": {
+        "home": 1,
+        "away": 1
+      },
+      "predicted_result": "draw",
+      "actual_result": "draw",
+      "is_result_correct": true,
+      "is_score_correct": true,
+      "result_probabilities": {
+        "away_win": 0.3931590085903872,
+        "draw": 0.2668268273940405,
+        "home_win": 0.34001416401557216
+      },
+      "score_candidates": [
+        {
+          "score": "1-1",
+          "home_goals": 1,
+          "away_goals": 1,
+          "result": "draw",
+          "poisson_probability": 0.12686524070164087,
+          "probability": 0.12686524070164093,
+          "combined_score": 0.12686524070164093
+        },
+        {
+          "score": "0-1",
+          "home_goals": 0,
+          "away_goals": 1,
+          "result": "away_win",
+          "poisson_probability": 0.10437323481485518,
+          "probability": 0.10437323481485522,
+          "combined_score": 0.10437323481485522
+        },
+        {
+          "score": "1-0",
+          "home_goals": 1,
+          "away_goals": 0,
+          "result": "home_win",
+          "poisson_probability": 0.09553795525005641,
+          "probability": 0.09553795525005646,
+          "combined_score": 0.09553795525005646
+        },
+        {
+          "score": "1-2",
+          "home_goals": 1,
+          "away_goals": 2,
+          "result": "away_win",
+          "poisson_probability": 0.08423243545541431,
+          "probability": 0.08423243545541435,
+          "combined_score": 0.08423243545541435
+        },
+        {
+          "score": "0-0",
+          "home_goals": 0,
+          "away_goals": 0,
+          "result": "draw",
+          "poisson_probability": 0.07859998043511607,
+          "probability": 0.07859998043511611,
+          "combined_score": 0.07859998043511611
         }
       ]
     }
