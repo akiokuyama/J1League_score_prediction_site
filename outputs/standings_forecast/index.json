@@ -1,8 +1,16 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-16T18:45:30+09:00",
-  "default_forecast": "2026-12-16T18:45:30+09:00",
+  "generated_at": "2026-12-23T11:00:43+09:00",
+  "default_forecast": "2026-12-23T11:00:43+09:00",
   "forecasts": [
+    {
+      "generated_at": "2026-12-23T11:00:43+09:00",
+      "data_file": "history/standings_forecast_20261223_110043.json",
+      "data_as_of": {
+        "label": "2026-12-19",
+        "completed_matches": 199
+      }
+    },
     {
       "generated_at": "2026-12-16T18:45:30+09:00",
       "data_file": "history/standings_forecast_20261216_184530.json",
